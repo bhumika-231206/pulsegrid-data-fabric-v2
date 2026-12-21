@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pulsegrid"
+version = "1.0.0"
+description = "A mini enterprise data fabric for financial-institution data: streaming ingestion, medallion lakehouse, SCD-2 mastering, data-quality gates, and a serving API in pure Python."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Talha Rehman" }]
+keywords = ["data-engineering", "etl", "medallion-architecture", "data-quality", "scd-type-2"]
+dependencies = []
+
+[project.scripts]
+pulsegrid = "pulsegrid.cli:main"
+
+[tool.setuptools]
+packages = ["pulsegrid"]
